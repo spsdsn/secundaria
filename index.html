@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Secundaria Técnica</title>
+
+<style>
+body { font-family: Arial; text-align: center; }
+button {
+    margin: 6px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #1976d2;
+    color: white;
+    box-shadow: 0 4px #0d47a1;
+}
+button:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px #0d47a1;
+}
+</style>
+</head>
+
+<body>
+
+<h1>SECUNDARIA TÉCNICA</h1>
+<h2>Selecciona tu grado</h2>
+
+<button onclick="mostrarMaterias('primero')">PRIMERO</button>
+<button onclick="mostrarMaterias('segundo')">SEGUNDO</button>
+<button onclick="mostrarMaterias('tercero')">TERCERO</button>
+<button onclick="salir()">SALIR</button>
+
+<hr>
+<div id="contenido"></div>
+
+<script>
+function abrirPDF(link){
+
+// ==================================================
+// ======== PEGAR AQUÍ LAS URL DE LOS PDF =========
+// ===== SOLO REEMPLAZA "PEGAR_URL_AQUI" =========
+// ==================================================
+
+
+// =========================
+// ===== PRIMER GRADO =====
+// =========================
+
+// Español I
+if(link==="URL_1_ESP_JUAN"){ window.open("https://drive.google.com/file/d/1qDZgr8d0ZlH8H4WOkvEOkSQtSNteziCH/view?usp=drive_link"); }
+if(link==="URL_1_ESP_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_ESP_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_ESP_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_ESP_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Matemáticas I
+if(link==="URL_1_MAT_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_MAT_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_MAT_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_MAT_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_MAT_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Ciencias I
+if(link==="URL_1_CIE_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_CIE_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_CIE_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_CIE_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_CIE_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Geografía
+if(link==="URL_1_GEO_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_GEO_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_GEO_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_GEO_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_GEO_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Formación Cívica I
+if(link==="URL_1_FCE_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_FCE_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_FCE_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_FCE_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_FCE_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Inglés I
+if(link==="URL_1_ING_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_ING_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_ING_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_ING_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_ING_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Educación Física
+if(link==="URL_1_EDF_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_EDF_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_EDF_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_EDF_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_EDF_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Artes
+if(link==="URL_1_ART_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_ART_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_ART_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_ART_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_ART_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Tecnología
+if(link==="URL_1_TEC_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_TEC_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_TEC_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_TEC_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_1_TEC_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+
+
+// =========================
+// ===== SEGUNDO GRADO =====
+// =========================
+
+// Español II
+if(link==="URL_2_ESP_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ESP_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ESP_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ESP_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ESP_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Matemáticas II
+if(link==="URL_2_MAT_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_MAT_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_MAT_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_MAT_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_MAT_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Física
+if(link==="URL_2_FIS_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_FIS_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_FIS_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_FIS_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_FIS_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Historia I
+if(link==="URL_2_HIS_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_HIS_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_HIS_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_HIS_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_HIS_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Formación Cívica II
+if(link==="URL_2_FCE_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_FCE_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_FCE_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_FCE_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_FCE_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Inglés II
+if(link==="URL_2_ING_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ING_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ING_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ING_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ING_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Educación Física
+if(link==="URL_2_EDF_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_EDF_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_EDF_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_EDF_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_EDF_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Artes
+if(link==="URL_2_ART_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ART_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ART_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ART_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_ART_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Tecnología
+if(link==="URL_2_TEC_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_TEC_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_TEC_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_TEC_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_2_TEC_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+
+
+// =========================
+// ===== TERCER GRADO =====
+// =========================
+
+// Español III
+if(link==="URL_3_ESP_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ESP_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ESP_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ESP_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ESP_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Matemáticas III
+if(link==="URL_3_MAT_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_MAT_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_MAT_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_MAT_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_MAT_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Química
+if(link==="URL_3_QUI_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_QUI_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_QUI_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_QUI_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_QUI_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Historia II
+if(link==="URL_3_HIS_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_HIS_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_HIS_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_HIS_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_HIS_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Formación Cívica
+if(link==="URL_3_FCE_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_FCE_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_FCE_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_FCE_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_FCE_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Inglés III
+if(link==="URL_3_ING_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ING_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ING_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ING_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ING_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Educación Física
+if(link==="URL_3_EDF_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_EDF_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_EDF_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_EDF_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_EDF_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Artes
+if(link==="URL_3_ART_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ART_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ART_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ART_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_ART_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+// Tecnología
+if(link==="URL_3_TEC_JUAN"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_TEC_MARIA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_TEC_CARLOS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_TEC_ANA"){ window.open("PEGAR_URL_AQUI","_blank"); }
+if(link==="URL_3_TEC_LUIS"){ window.open("PEGAR_URL_AQUI","_blank"); }
+
+}
+
+
+
+
+// <script>
+
+// function abrirPDF(link){
+// window.open(link,"_blank");
+// }
+
+function salir(){
+document.body.innerHTML="<h1>Gracias por usar la plataforma</h1>";
+}
+
+function bloqueMaestros(prefijo){
+return `
+<button onclick="abrirPDF('${prefijo}_JUAN')">Juan Pérez</button>
+<button onclick="abrirPDF('${prefijo}_MARIA')">María López</button>
+<button onclick="abrirPDF('${prefijo}_CARLOS')">Carlos Gómez</button>
+<button onclick="abrirPDF('${prefijo}_ANA')">Ana Torres</button>
+<button onclick="abrirPDF('${prefijo}_LUIS')">Luis Ramírez</button>
+<br><br>`;
+}
+
+function mostrarMaterias(grado){
+
+let html="";
+
+if(grado==="primero"){
+html=`
+<h2>PRIMER GRADO</h2>
+
+<h3>Español I</h3>
+${bloqueMaestros("URL_1_ESP")}
+
+<h3>Matemáticas I</h3>
+${bloqueMaestros("URL_1_MAT")}
+
+<h3>Ciencias I</h3>
+${bloqueMaestros("URL_1_CIE")}
+
+<h3>Geografía</h3>
+${bloqueMaestros("URL_1_GEO")}
+
+<h3>Formación Cívica I</h3>
+${bloqueMaestros("URL_1_FCE")}
+
+<h3>Inglés I</h3>
+${bloqueMaestros("URL_1_ING")}
+
+<h3>Educación Física</h3>
+${bloqueMaestros("URL_1_EDF")}
+
+<h3>Artes</h3>
+${bloqueMaestros("URL_1_ART")}
+
+<h3>Tecnología</h3>
+${bloqueMaestros("URL_1_TEC")}
+`;
+}
+
+if(grado==="segundo"){
+html=`
+<h2>SEGUNDO GRADO</h2>
+
+<h3>Español II</h3>
+${bloqueMaestros("URL_2_ESP")}
+
+<h3>Matemáticas II</h3>
+${bloqueMaestros("URL_2_MAT")}
+
+<h3>Física</h3>
+${bloqueMaestros("URL_2_FIS")}
+
+<h3>Historia I</h3>
+${bloqueMaestros("URL_2_HIS")}
+
+<h3>Formación Cívica II</h3>
+${bloqueMaestros("URL_2_FCE")}
+
+<h3>Inglés II</h3>
+${bloqueMaestros("URL_2_ING")}
+
+<h3>Educación Física</h3>
+${bloqueMaestros("URL_2_EDF")}
+
+<h3>Artes</h3>
+${bloqueMaestros("URL_2_ART")}
+
+<h3>Tecnología</h3>
+${bloqueMaestros("URL_2_TEC")}
+`;
+}
+
+if(grado==="tercero"){
+html=`
+<h2>TERCER GRADO</h2>
+
+<h3>Español III</h3>
+${bloqueMaestros("URL_3_ESP")}
+
+<h3>Matemáticas III</h3>
+${bloqueMaestros("URL_3_MAT")}
+
+<h3>Química</h3>
+${bloqueMaestros("URL_3_QUI")}
+
+<h3>Historia II</h3>
+${bloqueMaestros("URL_3_HIS")}
+
+<h3>Formación Cívica</h3>
+${bloqueMaestros("URL_3_FCE")}
+
+<h3>Inglés III</h3>
+${bloqueMaestros("URL_3_ING")}
+
+<h3>Educación Física</h3>
+${bloqueMaestros("URL_3_EDF")}
+
+<h3>Artes</h3>
+${bloqueMaestros("URL_3_ART")}
+
+<h3>Tecnología</h3>
+${bloqueMaestros("URL_3_TEC")}
+`;
+}
+
+document.getElementById("contenido").innerHTML=html;
+}
+
+</script>
+</body>
+</html>
